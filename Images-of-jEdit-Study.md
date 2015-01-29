@@ -1,4 +1,4 @@
-Click in the image to maximize it.
+Click on the image to maximize it.
 
 [![1-question](http://imagizer.imageshack.us/a/img537/5686/t14ghN.png)](http://imagizer.imageshack.us/a/img537/5686/t14ghN.png)
 [![2-question](http://imageshack.com/a/img537/1732/AgchiN.png)](http://imageshack.com/a/img537/1732/AgchiN.png)
